@@ -1,0 +1,6 @@
+{
+  "name": "PromptVision AI",
+  "description": "Advanced AI image reverse engineering and image-to-prompt intelligence platform for deep visual analysis, multi-model prompt generation, and recreation comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
